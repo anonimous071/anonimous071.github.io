@@ -10,8 +10,8 @@ window.OFAROL = {
   avaliacaoUrl: '',
 
   fusoHorario: 'America/Sao_Paulo',
-  diasAbertos: [1, 2, 3, 4, 5, 6], // 0 = domingo, 1 = segunda ... 6 = sábado
-  abre: '08:00',
-  fecha: '19:00',
+  diasAbertos: [0, 2, 3, 4, 5, 6], // 0 = domingo, 1 = segunda ... 6 = sábado
+  abre: '13:30',
+  fecha: '20:30',
   horaDoFarol: { inicio: '17:00', fim: '19:00' }
 };

@@ -7,7 +7,7 @@
        e o único conteúdo de fora é o quadro do mural, do Padlet. Para incluir algo externo, veja "Segurança" no README. -->
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-/x7W7R75k8Roq0WaVRQX9blP4OufE5xbAdzklGxsgpw='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self'; frame-src https://padlet.com; object-src 'none'; base-uri 'self'; form-action 'none'">
   <title>Cafeteria O Farol · Café e confeitaria em Guaratuba, PR</title>
-  <meta name="description" content="Cafeteria O Farol, no centro de Guaratuba (PR): cafés especiais, doces artesanais, brunch e opções veganas. Seg. a sáb., 8h às 19h. Pedidos pelo WhatsApp.">
+  <meta name="description" content="Cafeteria O Farol, no centro de Guaratuba (PR): cafés especiais, doces artesanais, brunch e opções veganas. Ter. a dom., 13h30 às 20h30. Pedidos pelo WhatsApp.">
   <meta name="theme-color" content="#F5EEE2">
   <link rel="icon" type="image/png" sizes="48x48" href="favicon-48.png">
   <link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png">
@@ -17,7 +17,7 @@
   <meta property="og:locale" content="pt_BR">
   <meta property="og:site_name" content="Cafeteria O Farol">
   <meta property="og:title" content="Cafeteria O Farol · Guaratuba, PR">
-  <meta property="og:description" content="Sempre uma luz acesa. Cafés especiais, confeitaria artesanal e brunch no centro de Guaratuba. Seg. a sáb., 8h às 19h. Pedidos pelo WhatsApp.">
+  <meta property="og:description" content="Sempre uma luz acesa. Cafés especiais, confeitaria artesanal e brunch no centro de Guaratuba. Ter. a dom., 13h30 às 20h30. Pedidos pelo WhatsApp.">
   <link rel="canonical" href="https://cafeteria-o-farol.github.io/">
   <meta property="og:url" content="https://cafeteria-o-farol.github.io/">
   <meta property="og:image" content="https://cafeteria-o-farol.github.io/assets/img/og-image.png">
@@ -30,8 +30,8 @@
   <link rel="preload" href="assets/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/css/style.css?v=11">
   <script>document.documentElement.classList.add('js');</script>
-  <script src="assets/js/config.js"></script>
-  <script src="assets/js/main.js?v=11" defer></script>
+  <script src="assets/js/config.js?v=2"></script>
+  <script src="assets/js/main.js?v=12" defer></script>
 
   <script type="application/ld+json">
   {
@@ -57,9 +57,9 @@
     "areaServed": { "@type": "City", "name": "Guaratuba" },
     "openingHoursSpecification": [{
       "@type": "OpeningHoursSpecification",
-      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
-      "opens": "08:00",
-      "closes": "19:00"
+      "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+      "opens": "13:30",
+      "closes": "20:30"
     }],
     "potentialAction": {
       "@type": "OrderAction",
@@ -120,7 +120,7 @@
         <!-- O essencial numa linha só: se está aberto agora com o horário, e o endereço.
              "Aberto agora" / "Fechado agora" vem do main.js; sem JavaScript, aparece só o horário. -->
         <p class="hero__info">
-          <a class="hero__item" href="#visite" data-status data-status-curto><span class="status__luz" aria-hidden="true"></span><span><span class="hero__agora" data-status-texto></span>Seg. a sáb., 8h às 19h</span></a>
+          <a class="hero__item" href="#visite" data-status data-status-curto><span class="status__luz" aria-hidden="true"></span><span><span class="hero__agora" data-status-texto></span>Ter. a dom., 13h30 às 20h30</span></a>
           <a class="hero__item" href="https://www.google.com/maps/search/?api=1&amp;query=R.%20Cap.%20Jo%C3%A3o%20Pedro%2C%20158%20-%20Centro%2C%20Guaratuba%20-%20PR" target="_blank" rel="noopener"><svg class="icone" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M8 14.5s4.8-4.2 4.8-8A4.8 4.8 0 0 0 3.2 6.5c0 3.8 4.8 8 4.8 8Z"/><circle cx="8" cy="6.5" r="1.7"/></svg>R. Cap. João Pedro, 158 · Centro</a>
         </p>
       </div>
@@ -140,17 +140,17 @@
             <button class="btn btn--contorno" type="button" data-copiar="R. Cap. João Pedro, 158 - Centro, Guaratuba - PR">Copiar endereço</button>
           </div>
           <div class="horarios revelar" style="--atraso:.16s">
-            <h3 class="horarios__titulo">Segunda a sábado, das 8h às 19h</h3>
+            <h3 class="horarios__titulo">Terça a domingo, das 13h30 às 20h30</h3>
             <ul class="horarios__lista">
-              <li data-dia="1"><span>Segunda</span><span>8h às 19h</span></li>
-              <li data-dia="2"><span>Terça</span><span>8h às 19h</span></li>
-              <li data-dia="3"><span>Quarta</span><span>8h às 19h</span></li>
-              <li data-dia="4"><span>Quinta</span><span>8h às 19h</span></li>
-              <li data-dia="5"><span>Sexta</span><span>8h às 19h</span></li>
-              <li data-dia="6"><span>Sábado</span><span>8h às 19h</span></li>
-              <li data-dia="0"><span>Domingo</span><span>Fechado</span></li>
+              <li data-dia="2"><span>Terça</span><span>13h30 às 20h30</span></li>
+              <li data-dia="3"><span>Quarta</span><span>13h30 às 20h30</span></li>
+              <li data-dia="4"><span>Quinta</span><span>13h30 às 20h30</span></li>
+              <li data-dia="5"><span>Sexta</span><span>13h30 às 20h30</span></li>
+              <li data-dia="6"><span>Sábado</span><span>13h30 às 20h30</span></li>
+              <li data-dia="0"><span>Domingo</span><span>13h30 às 20h30</span></li>
+              <li data-dia="1"><span>Segunda</span><span>Fechado</span></li>
             </ul>
-            <p class="horarios__farol"><img src="assets/img/icones/fim-de-tarde.svg" alt="" width="25" height="16">Hora do Farol, de segunda a sábado, das 17h às 19h</p>
+            <p class="horarios__farol"><img src="assets/img/icones/fim-de-tarde.svg" alt="" width="25" height="16">Hora do Farol, de terça a domingo, das 17h às 19h</p>
           </div>
         </div>
 
@@ -178,7 +178,7 @@
             <img src="assets/img/logo/logo-vertical-negativo.svg" alt="Placa d’O Farol na fachada" width="265" height="227">
           </div>
           <p class="status status--placa fachada__status" data-status>
-            <span class="status__luz" aria-hidden="true"></span><span data-status-texto>Segunda a sábado, das 8h às 19h</span>
+            <span class="status__luz" aria-hidden="true"></span><span data-status-texto>Terça a domingo, das 13h30 às 20h30</span>
           </p>
         </div>
       </div>
@@ -244,7 +244,7 @@
 
         <ul class="valores" aria-label="Nossos valores">
           <li class="valor revelar"><h3>Acolhimento</h3><p>Receber todo mundo como em casa.</p></li>
-          <li class="valor revelar" style="--atraso:.08s"><h3>Cuidado artesanal</h3><p>Feito à mão, com bons ingredientes.</p></li>
+          <li class="valor revelar" style="--atraso:.08s"><h3>Cuidado artesanal</h3><p>Feito à mão, com ingredientes selecionados.</p></li>
           <li class="valor revelar" style="--atraso:.16s"><h3>Constância</h3><p>Como o farol que não apaga: a mesma qualidade todo dia.</p></li>
           <li class="valor revelar" style="--atraso:.24s"><h3>Encontro</h3><p>Espaço para conversas, pausas e boas ideias.</p></li>
         </ul>
@@ -336,7 +336,7 @@
       </div>
     </section>
 
-    <!-- Mural do Farol: fotos de quem passou por aqui (#OndeALuzAcende).
+         As fotos são enviadas e aprovadas no Padlet e aparecem no quadro abaixo. -->
          As fotos entram pelo config.js; os quadros "Sua foto aqui" completam o mural. -->
     <section class="secao secao--farol mural" id="mural" aria-labelledby="titulo-mural">
       <div class="container">
@@ -370,7 +370,7 @@
         <div class="hora__texto">
           <p class="sobrelinha revelar">O ritual da casa · 17h às 19h</p>
           <h2 class="titulo-1 revelar" id="titulo-hora">A luz acende no fim da tarde.</h2>
-          <p class="lead revelar" style="--atraso:.08s">Café coado + doce do dia, num horário fixo, de segunda a sábado. É quando o café mais recebe gente: quem sai do trabalho, quem vem do treino, quem passeia pelo centro depois da praia.</p>
+          <p class="lead revelar" style="--atraso:.08s">Café coado + doce do dia, num horário fixo, de terça a domingo. É quando o café mais recebe gente: quem sai do trabalho, quem vem do treino, quem passeia pelo centro depois da praia.</p>
           <div class="contagem revelar" data-contagem style="--atraso:.16s">
             <p class="contagem__rotulo" data-contagem-rotulo>Hora do Farol</p>
             <p class="contagem__valor" data-contagem-valor>Das 17h às 19h</p>
@@ -413,7 +413,7 @@
       <div class="rodape__texto">
         <p class="rodape__assinatura">Sempre uma luz acesa.</p>
         <p>R. Cap. João Pedro, 158 · Centro · Guaratuba, PR</p>
-        <p>Segunda a sábado, das 8h às 19h. Hora do Farol, das 17h às 19h.</p>
+        <p>Terça a domingo, das 13h30 às 20h30. Hora do Farol, das 17h às 19h.</p>
       </div>
       <nav class="rodape__links" aria-label="Rodapé">
         <a href="cardapio/" data-cardapio>Cardápio</a>

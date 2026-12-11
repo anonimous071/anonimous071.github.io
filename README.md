@@ -17,7 +17,7 @@ O que muda com frequência fica em `assets/js/config.js`:
 - `horaDoFarol`: início e fim do ritual da tarde, usados na contagem regressiva.
 - `avaliacaoUrl`: link para avaliar a cafeteria no Google, começando com `https://`. Enquanto estiver vazio, o link "Deixar uma avaliação no Google" não aparece no mural.
 
-Os horários também estão escritos no `index.html`: no início, na tabela de horários, no rodapé, na descrição para o Google e nos dados para o Google. Se mudarem, atualize os dois arquivos (procure por `19h` e `19:00`).
+Os horários também estão escritos no `index.html`: no início, na tabela de horários, no rodapé, na descrição para o Google e nos dados para o Google. Se mudarem, atualize os dois arquivos (procure por `20h30` e `20:30`).
 
 O link do WhatsApp para pedidos (`https://wa.me/message/LRYPQLJEQ4PVL1`) aparece em cinco lugares no `index.html`: no botão do início, no "Fazer pedido" do topo, na seção "Pedidos e contato", no rodapé e nos dados para o Google. Se mudar, troque em todos (procure por `wa.me`).
 
