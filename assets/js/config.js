@@ -7,7 +7,7 @@ window.OFAROL = {
 
   // Link para avaliar no Google (no Perfil da Empresa: "Pedir avaliações").
   // Enquanto estiver vazio, o link "Deixar uma avaliação" não aparece no mural.
-  avaliacaoUrl: '',
+  avaliacaoUrl: 'https://g.page/r/Cd1cKK4K66wEEBM/review',
 
   fusoHorario: 'America/Sao_Paulo',
   diasAbertos: [0, 2, 3, 4, 5, 6], // 0 = domingo, 1 = segunda ... 6 = sábado

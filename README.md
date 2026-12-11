@@ -111,8 +111,8 @@ QR code das mesas: imprima o endereço embaixo do QR e confira de vez em quando 
 - Os itens da vitrine são exemplos tirados do manual; ajustar com o cardápio real.
 - Adicionar o Instagram quando existir.
 - As mensagens da conversa na seção de pedidos são exemplos de perguntas; troque se quiser outras.
-- Criar o Perfil da Empresa no Google e enviar o sitemap no Search Console (veja "Google").
-- Com o Perfil da Empresa criado, copiar o link de "Pedir avaliações" para o `avaliacaoUrl` do `config.js`.
+- Enviar o sitemap no Search Console (veja "Google"). O Perfil da Empresa já existe, na conta Google da cafeteria.
+- Colocar fotos no Perfil da Empresa no Google (fachada, balcão, cafés e doces) e um QR code do link de avaliação no balcão.
 
 ## Estrutura
 
