@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <!-- Segurança: só rodam scripts do próprio site (o script da classe "js", mais abaixo, entra pelo hash)
-       e nada é carregado de fora. Para incluir algo externo, veja "Segurança" no README. -->
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-/x7W7R75k8Roq0WaVRQX9blP4OufE5xbAdzklGxsgpw='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+       e o único conteúdo de fora é o quadro do mural, do Padlet. Para incluir algo externo, veja "Segurança" no README. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-/x7W7R75k8Roq0WaVRQX9blP4OufE5xbAdzklGxsgpw='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self'; frame-src https://padlet.com; object-src 'none'; base-uri 'self'; form-action 'none'">
   <title>Cafeteria O Farol · Café e confeitaria em Guaratuba, PR</title>
   <meta name="description" content="Cafeteria O Farol, no centro de Guaratuba (PR): cafés especiais, doces artesanais, brunch e opções veganas. Seg. a sáb., 8h às 19h. Pedidos pelo WhatsApp.">
   <meta name="theme-color" content="#F5EEE2">
@@ -28,10 +28,10 @@
 
   <link rel="preload" href="assets/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/css/style.css?v=10">
+  <link rel="stylesheet" href="assets/css/style.css?v=11">
   <script>document.documentElement.classList.add('js');</script>
   <script src="assets/js/config.js"></script>
-  <script src="assets/js/main.js?v=10" defer></script>
+  <script src="assets/js/main.js?v=11" defer></script>
 
   <script type="application/ld+json">
   {
@@ -344,36 +344,23 @@
           <div class="mural__texto">
             <p class="sobrelinha revelar">Mural do Farol</p>
             <h2 class="titulo-1 revelar" id="titulo-mural">Mostre você onde a luz acende.</h2>
-            <p class="lead revelar" style="--atraso:.06s">Tirou uma foto aqui? Poste com a hashtag ou mande pelo WhatsApp, e ela pode aparecer neste mural.</p>
+            <p class="lead revelar" style="--atraso:.06s">Tirou uma foto aqui? Coloque no mural você mesmo: toque em “Colocar minha foto” e escolha a foto do celular. Não precisa de cadastro.</p>
           </div>
           <div class="mural__chamada revelar" style="--atraso:.12s">
             <p class="mural__hashtag">#OndeALuzAcende</p>
             <div class="mural__acoes">
-              <a class="btn btn--luz" href="https://wa.me/message/LRYPQLJEQ4PVL1" target="_blank" rel="noopener">Mandar minha foto <span class="seta" aria-hidden="true">↗</span></a>
+              <a class="btn btn--luz" href="https://padlet.com/ofarolguaratuba/mural-do-farol-ondealuzacende-s026apmt4cumbvt5yqfg" target="_blank" rel="noopener">Colocar minha foto <span class="seta" aria-hidden="true">↗</span></a>
               <button class="btn btn--contorno" type="button" data-copiar="#OndeALuzAcende" data-copiar-aviso="Hashtag copiada. Agora é só postar!">Copiar hashtag</button>
             </div>
             <a class="mural__avaliar" href="#mural" target="_blank" rel="noopener" data-avaliacao hidden>Deixar uma avaliação no Google <span aria-hidden="true">↗</span></a>
-            <p class="mural__nota">Só entram no mural fotos enviadas ou autorizadas por quem aparece nelas.</p>
+            <p class="mural__nota">As fotos aparecem depois de aprovadas pela equipe do Farol. Publique só fotos suas ou de quem autorizou.</p>
           </div>
         </div>
-        <ul class="mural__fotos" data-mural aria-label="Fotos do mural">
-          <li class="mural__card mural__card--convite revelar">
-            <div class="mural__foto"><img src="assets/img/grafismos/feixe.svg" alt="" width="62" height="30" loading="lazy"><span>Sua foto aqui</span></div>
-            <p class="mural__legenda">A luz acesa na porta</p>
-          </li>
-          <li class="mural__card mural__card--convite revelar" style="--atraso:.06s">
-            <div class="mural__foto"><img src="assets/img/icones/cafe.svg" alt="" width="48" height="50" loading="lazy"><span>Sua foto aqui</span></div>
-            <p class="mural__legenda">O primeiro gole</p>
-          </li>
-          <li class="mural__card mural__card--convite revelar" style="--atraso:.12s">
-            <div class="mural__foto"><img src="assets/img/icones/bolos-e-doces.svg" alt="" width="54" height="40" loading="lazy"><span>Sua foto aqui</span></div>
-            <p class="mural__legenda">O doce do dia</p>
-          </li>
-          <li class="mural__card mural__card--convite revelar" style="--atraso:.18s">
-            <div class="mural__foto"><img src="assets/img/icones/fim-de-tarde.svg" alt="" width="56" height="36" loading="lazy"><span>Sua foto aqui</span></div>
-            <p class="mural__legenda">A Hora do Farol</p>
-          </li>
-        </ul>
+        <!-- Mural no Padlet: as fotos são enviadas e aprovadas lá, e aparecem aqui -->
+        <div class="mural__quadro revelar">
+          <iframe src="https://padlet.com/embed/s026apmt4cumbvt5yqfg" title="Mural do Farol: fotos dos clientes com #OndeALuzAcende" loading="lazy" allow="camera; clipboard-write" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        </div>
+        <p class="mural__abrir"><a href="https://padlet.com/ofarolguaratuba/mural-do-farol-ondealuzacende-s026apmt4cumbvt5yqfg" target="_blank" rel="noopener">Abrir o mural em tela cheia <span aria-hidden="true">↗</span></a></p>
       </div>
     </section>
 

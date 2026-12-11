@@ -7,7 +7,6 @@
 
   const cfg = Object.assign({
     cardapioUrl: '',
-    mural: [],
     avaliacaoUrl: '',
     fusoHorario: 'America/Sao_Paulo',
     diasAbertos: [1, 2, 3, 4, 5, 6],
@@ -20,7 +19,7 @@
   const $$ = (s, el = document) => Array.from(el.querySelectorAll(s));
   const movimentoReduzido = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  /* ---------- Links e fotos do config.js passam por uma checagem ---------- */
+  /* ---------- Links do config.js passam por uma checagem ---------- */
   // Um link só vale com https (ou se for do próprio site). Um "javascript:" ou um endereço
   // digitado errado no config.js é ignorado, com um aviso no console do navegador.
   const mesmoSite = (url) => url.origin === location.origin && url.protocol === location.protocol && /^(https?|file):$/.test(url.protocol);
@@ -33,58 +32,12 @@
     console.warn(`config.js: ${nome} ignorado ("${valor}"). Use um endereço que comece com https://`);
     return '';
   };
-  // Fotos do mural: só arquivos do próprio site (pasta assets/img/mural/)
-  const fotoDoSite = (valor) => {
-    try {
-      const url = new URL(String(valor).trim(), location.href);
-      if (mesmoSite(url)) return url.href;
-    } catch (e) { /* endereço inválido */ }
-    console.warn(`config.js: foto do mural ignorada ("${valor}"). Ela precisa estar no próprio site, em assets/img/mural/`);
-    return '';
-  };
 
   /* ---------- Cardápio: todos os botões apontam para o mesmo lugar ---------- */
   const cardapioUrl = enderecoSeguro(cfg.cardapioUrl, 'cardapioUrl');
   if (cardapioUrl) $$('[data-cardapio]').forEach((a) => { a.href = cardapioUrl; });
 
-  /* ---------- Mural do Farol: as fotos do config.js entram antes dos convites ---------- */
-  const mural = $('[data-mural]');
-  const fotosMural = (Array.isArray(cfg.mural) ? cfg.mural : [])
-    .filter((f) => f && f.foto)
-    .map((f) => ({ foto: fotoDoSite(f.foto), nome: f.nome ? String(f.nome) : '', texto: f.texto ? String(f.texto) : '' }))
-    .filter((f) => f.foto);
-  if (mural && fotosMural.length) {
-    const convites = $$('.mural__card--convite', mural);
-    const novas = document.createDocumentFragment();
-    fotosMural.forEach((f, i) => {
-      const card = document.createElement('li');
-      card.className = 'mural__card revelar';
-      card.style.setProperty('--atraso', `${(i % 4) * 0.06}s`);
-      const moldura = document.createElement('div');
-      moldura.className = 'mural__foto';
-      const img = document.createElement('img');
-      img.src = f.foto;
-      img.alt = f.nome ? `Foto de ${f.nome} no Farol` : 'Foto de um cliente no Farol';
-      img.loading = 'lazy';
-      moldura.appendChild(img);
-      card.appendChild(moldura);
-      if (f.texto || f.nome) {
-        const legenda = document.createElement('p');
-        legenda.className = 'mural__legenda';
-        if (f.texto) legenda.append(`“${f.texto}”`);
-        if (f.nome) {
-          const nome = document.createElement('span');
-          nome.textContent = f.nome;
-          legenda.appendChild(nome);
-        }
-        card.appendChild(legenda);
-      }
-      novas.appendChild(card);
-    });
-    mural.insertBefore(novas, convites[0] || null);
-    // Os convites completam o mural até 4 quadros, e sempre sobra um "Sua foto aqui"
-    convites.slice(Math.max(1, 4 - fotosMural.length)).forEach((c) => c.remove());
-  }
+  /* ---------- Mural do Farol: o link de avaliação aparece quando existe ---------- */
   const avaliacaoUrl = enderecoSeguro(cfg.avaliacaoUrl, 'avaliacaoUrl');
   if (avaliacaoUrl) $$('[data-avaliacao]').forEach((a) => { a.href = avaliacaoUrl; a.hidden = false; });
 

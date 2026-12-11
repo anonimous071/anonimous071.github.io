@@ -15,12 +15,11 @@ O que muda com frequência fica em `assets/js/config.js`:
 - `cardapioUrl`: link do cardápio, começando com `https://`. Enquanto estiver vazio, os botões "Ver cardápio" levam a uma página de aviso ("O cardápio está saindo do forno").
 - `diasAbertos`, `abre`, `fecha`: dias e horário de funcionamento (0 = domingo). Eles controlam o aviso "Aberto agora / Fechado agora", a luminária da fachada e o destaque do dia na tabela de horários.
 - `horaDoFarol`: início e fim do ritual da tarde, usados na contagem regressiva.
-- `mural`: fotos do Mural do Farol (veja "Mural do Farol", abaixo).
 - `avaliacaoUrl`: link para avaliar a cafeteria no Google, começando com `https://`. Enquanto estiver vazio, o link "Deixar uma avaliação no Google" não aparece no mural.
 
 Os horários também estão escritos no `index.html`: no início, na tabela de horários, no rodapé, na descrição para o Google e nos dados para o Google. Se mudarem, atualize os dois arquivos (procure por `19h` e `19:00`).
 
-O link do WhatsApp para pedidos (`https://wa.me/message/LRYPQLJEQ4PVL1`) aparece em seis lugares no `index.html`: no botão do início, no "Fazer pedido" do topo, na seção "Pedidos e contato", no "Mandar minha foto" do Mural do Farol, no rodapé e nos dados para o Google. Se mudar, troque em todos (procure por `wa.me`).
+O link do WhatsApp para pedidos (`https://wa.me/message/LRYPQLJEQ4PVL1`) aparece em cinco lugares no `index.html`: no botão do início, no "Fazer pedido" do topo, na seção "Pedidos e contato", no rodapé e nos dados para o Google. Se mudar, troque em todos (procure por `wa.me`).
 
 ## Link fixo do cardápio
 
@@ -28,18 +27,15 @@ O link do WhatsApp para pedidos (`https://wa.me/message/LRYPQLJEQ4PVL1`) aparece
 
 ## Mural do Farol
 
-O mural fica entre a Vitrine e a Hora do Farol, com a hashtag **#OndeALuzAcende**. Quem passa pela cafeteria posta a foto com a hashtag ou manda pelo WhatsApp (botão "Mandar minha foto"). O site não recebe fotos sozinho: quem escolhe o que entra é a cafeteria, e só com a autorização de quem aparece na foto.
+O mural fica entre a Vitrine e a Hora do Farol, com a hashtag **#OndeALuzAcende**. Ele é um padlet da conta `ofarolguaratuba` no Padlet ("Mural do Farol · #OndeALuzAcende"), mostrado dentro da seção:
 
-Para colocar uma foto:
+- Quem visita toca em "Colocar minha foto", escolhe a foto do celular e envia, sem cadastro. No computador, dá para enviar direto pelo quadro da página.
+- **Cada foto espera aprovação antes de aparecer.** Os pedidos chegam no Padlet (no app ou em padlet.com, com a conta da cafeteria): aprove ou recuse. Recuse foto que não seja da cafeteria, com criança sem o responsável junto, ou com alguém que parece não ter autorizado.
+- Para tirar uma foto que já está no mural, apague no próprio Padlet.
+- O link do padlet está em dois lugares no `index.html` (o botão "Colocar minha foto" e o "Abrir o mural em tela cheia"), e o quadro usa o endereço `https://padlet.com/embed/s026apmt4cumbvt5yqfg`. Se trocar de padlet, troque os três (procure por `padlet.com`).
+- A aprovação é uma configuração do padlet (Configurações → Moderação → "Exigir aprovação"). Não desligue: sem ela, qualquer pessoa publica qualquer coisa direto no site.
 
-1. Salve a foto em JPG, com uns 1000 px de largura, e envie para a pasta `assets/img/mural/`. No mural ela aparece em formato retrato (4:5), cortada pelo centro. Foto de outro site (um link do Instagram, por exemplo) não entra: ela precisa estar nessa pasta.
-2. No `config.js`, acrescente uma linha dentro de `mural`, por exemplo:
-   `{ foto: 'assets/img/mural/ana.jpg', nome: 'Ana', texto: 'O melhor coado da cidade!' },`
-   `nome` e `texto` são opcionais. A primeira da lista aparece primeiro, então ponha as mais novas em cima.
-
-Enquanto houver menos de quatro fotos, os quadros "Sua foto aqui" completam o mural, e sempre sobra um, como convite.
-
-Para a hashtag pegar, vale deixá-la à vista na loja: no balcão, no cardápio e nos stories.
+Para a hashtag pegar, vale deixá-la à vista na loja: no balcão, no cardápio e nos stories. Junto, um QR code para o link do "Colocar minha foto" ajuda quem está na mesa.
 
 ## Logo, ícones, selos, padrões e fotos
 
@@ -63,7 +59,7 @@ Onde cada coisa aparece:
 - A casa: foto da janela com o Selo colado; valores com o Sol pousado na linha
 - O que tem aqui: quadro Areia sobre as Ondas em Azul Maré, como o post "Bolo do dia"
 - Vitrine: toldo com as Listras do farol; bolo do dia sobre as Ondas, como no post do manual
-- Mural do Farol: fundo Azul Farol com os Sóis bem de leve, como o fundo de stories do manual; as fotos são polaroides presas com fita âmbar
+- Mural do Farol: fundo Azul Farol com os Sóis bem de leve, como o fundo de stories do manual; o quadro do Padlet fica numa moldura Areia presa com fita âmbar
 - Hora do Farol: fundo âmbar, como o post do manual; o sol se põe atrás do mar; o Feixe de luz marca a contagem, numa caixa Azul Farol
 - Rodapé: Faixas do pôr do sol e Ondas
 - Página do cardápio: Sóis bem de leve no fundo
@@ -92,21 +88,21 @@ O que só quem cuida das contas da cafeteria pode fazer:
 
 ## Segurança
 
-O site é estático: não tem login, formulário, banco de dados nem cookies, e não recebe arquivos de visitantes. Isso já fecha a maior parte das brechas comuns. Além disso:
+O site é estático: não tem login, formulário, banco de dados nem cookies, e não recebe arquivos de visitantes (as fotos do mural vão para o Padlet, não para o site). Isso já fecha a maior parte das brechas comuns. Além disso:
 
-- **Só rodam scripts do próprio site.** Cada página tem uma Content-Security-Policy (a linha `<meta http-equiv="Content-Security-Policy">` no começo do `<head>`), que só libera arquivos do próprio site: nada é carregado de fora. Se um dia entrar algo de fora (um mapa embutido, um mural do Padlet, um pixel de anúncio), libere o domínio nessa linha em cada página (`index.html`, `cardapio/index.html` e `404.html`). Sem isso, o navegador bloqueia.
-- **As fontes ficam no próprio site** (`assets/fonts/`). Por isso as visitas não passam pelo Google, e o endereço IP de quem visita não vai para ninguém além do GitHub, que hospeda o site.
+- **Só rodam scripts do próprio site.** Cada página tem uma Content-Security-Policy (a linha `<meta http-equiv="Content-Security-Policy">` no começo do `<head>`), que só libera arquivos do próprio site. A única exceção é o quadro do mural no `index.html` (`frame-src https://padlet.com`): ele roda isolado, sem acesso à página. Se um dia entrar algo de fora (um mapa embutido, um pixel de anúncio), libere o domínio nessa linha em cada página (`index.html`, `cardapio/index.html` e `404.html`). Sem isso, o navegador bloqueia.
+- **As fontes ficam no próprio site** (`assets/fonts/`), então as visitas não passam pelo Google. O quadro do mural só carrega quando a pessoa rola até ele; a partir daí, quem visita também se conecta ao Padlet.
+- **Conta do Padlet:** quem entra nela aprova fotos e muda o mural. Use uma senha só dela e, se o Padlet oferecer, ligue a verificação em duas etapas nas configurações da conta.
 - O único script escrito dentro do `index.html` (`document.documentElement.classList.add('js');`) é liberado pelo hash `sha256-…` da mesma linha. Se esse script mudar, o hash também precisa mudar.
-- **Os links do `config.js` passam por uma checagem.** `cardapioUrl` e `avaliacaoUrl` só valem com `https://`, e as fotos do mural só valem se estiverem no próprio site. Fora disso, o endereço é ignorado e aparece um aviso no console do navegador.
+- **Os links do `config.js` passam por uma checagem.** `cardapioUrl` e `avaliacaoUrl` só valem com `https://`. Fora disso, o endereço é ignorado e aparece um aviso no console do navegador.
 - **Limite do GitHub Pages:** ele não deixa configurar cabeçalhos de segurança como o `X-Frame-Options`, então outro site consegue mostrar esta página dentro de um quadro. Como aqui não há login nem pagamento, o risco é baixo. Com domínio próprio atrás de um serviço como o Cloudflare, dá para incluir esses cabeçalhos.
 - **Conta do GitHub:** quem entra na conta `ananespolo`, dona da organização `cafeteria-o-farol`, muda o site. Mantenha a verificação em duas etapas ligada (Settings → Password and authentication).
 
 Mural e WhatsApp:
 
-- Só publique foto com a autorização de quem aparece. Foto com criança, só com a autorização do responsável.
-- Foto mandada pelo WhatsApp como foto chega sem a localização do celular. Se chegar como documento, tire os dados antes de publicar (no Windows: botão direito no arquivo → Propriedades → Detalhes → Remover propriedades e informações pessoais).
+- Na aprovação do Padlet, só aceite foto que pareça autorizada por quem aparece. Foto com criança, só se estiver claro que veio do responsável.
+- O mural não puxa a hashtag sozinho: o que for postado com #OndeALuzAcende no Instagram não aparece aqui.
 - No WhatsApp da cafeteria, abra só fotos. Arquivos e links mandados por números desconhecidos podem ser golpe.
-- O mural não puxa a hashtag sozinho: o que for postado com #OndeALuzAcende só aparece aqui se a cafeteria escolher.
 
 QR code das mesas: imprima o endereço embaixo do QR e confira de vez em quando se ninguém colou outro QR por cima (é um golpe comum).
 
@@ -125,9 +121,9 @@ QR code das mesas: imprima o endereço embaixo do QR e confira de vez em quando 
 - `404.html`: página de erro
 - `sitemap.xml`: lista de páginas para o Google
 - `assets/css/style.css`: estilos e paleta da marca
-- `assets/js/main.js`: interações (status ao vivo, contagem da Hora do Farol, filtros da vitrine, fotos do mural, menu marcado conforme a seção)
+- `assets/js/main.js`: interações (status ao vivo, contagem da Hora do Farol, filtros da vitrine, menu marcado conforme a seção)
 - `assets/js/cardapio.js`: redirecionamento do endereço curto `/cardapio/`, com a mesma checagem de links do `main.js`
 - `assets/fonts/`: fontes Fraunces e DM Sans, de licença livre (veja o README da pasta)
-- `assets/img/`: logo, ícones, selos, grafismos, padrões, fotos (as do mural ficam em `mural/`) e imagem de compartilhamento
+- `assets/img/`: logo, ícones, selos, grafismos, padrões, fotos e imagem de compartilhamento
 
 Site estático, sem etapa de build: o que for enviado para a branch `main` vai ao ar pelo GitHub Pages em cerca de um minuto.
