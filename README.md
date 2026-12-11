@@ -2,9 +2,11 @@
 
 Landing page da Cafeteria O Farol, cafeteria e confeitaria no centro de Guaratuba (PR).
 
-**Site:** https://ananespolo.github.io/cafeteria-o-farol/
+**Site:** https://cafeteria-o-farol.github.io/
 
-O endereço antigo, `https://ananespolo.github.io/o-farol/`, leva para este. Quem faz isso é o repositório `ananespolo/o-farol`, que só tem o redirecionamento: não apague esse repositório enquanto o link antigo ainda circular.
+O site fica no repositório `cafeteria-o-farol/cafeteria-o-farol.github.io`, da organização `cafeteria-o-farol` no GitHub.
+
+Os endereços antigos levam para este: `https://ananespolo.github.io/cafeteria-o-farol/` (repositório `ananespolo/cafeteria-o-farol`) e `https://ananespolo.github.io/o-farol/` (repositório `ananespolo/o-farol`). Os dois repositórios só têm o redirecionamento: não apague nenhum deles enquanto os links antigos ainda circularem.
 
 ## Como atualizar
 
@@ -22,7 +24,7 @@ O link do WhatsApp para pedidos (`https://wa.me/message/LRYPQLJEQ4PVL1`) aparece
 
 ## Link fixo do cardápio
 
-`https://ananespolo.github.io/cafeteria-o-farol/cardapio/` redireciona para o `cardapioUrl`. Use esse endereço no QR code das mesas: se o cardápio mudar de lugar, basta trocar o link no `config.js` e o QR continua valendo.
+`https://cafeteria-o-farol.github.io/cardapio/` redireciona para o `cardapioUrl`. Use esse endereço no QR code das mesas: se o cardápio mudar de lugar, basta trocar o link no `config.js` e o QR continua valendo.
 
 ## Mural do Farol
 
@@ -85,7 +87,7 @@ A página `cardapio/` fica fora da busca (`noindex`), para o Google mostrar a p�
 O que só quem cuida das contas da cafeteria pode fazer:
 
 - **Perfil da Empresa no Google** (business.google.com): é o que faz a cafeteria aparecer no Maps e em buscas como "cafeteria perto de mim". Use o mesmo nome, endereço e horário do site, e coloque este site como link.
-- **Google Search Console** (search.google.com/search-console): adicione `https://ananespolo.github.io/cafeteria-o-farol/` como "Prefixo do URL" e verifique pela opção "Tag HTML". Essa tag vai no `<head>` do `index.html`. Depois envie o `sitemap.xml`.
+- **Google Search Console** (search.google.com/search-console): adicione `https://cafeteria-o-farol.github.io/` como "Prefixo do URL" e verifique pela opção "Tag HTML". Essa tag vai no `<head>` do `index.html`. Depois envie o `sitemap.xml`.
 - **Domínio próprio** (opcional, registro.br): um endereço como cafeteriaofarol.com.br pode apontar para este mesmo site pelo GitHub Pages. Se fizer isso, verifique o domínio nas configurações da conta do GitHub (Settings → Pages), para ninguém conseguir usá-lo em outro site.
 
 ## Segurança
@@ -97,7 +99,7 @@ O site é estático: não tem login, formulário, banco de dados nem cookies, e 
 - O único script escrito dentro do `index.html` (`document.documentElement.classList.add('js');`) é liberado pelo hash `sha256-…` da mesma linha. Se esse script mudar, o hash também precisa mudar.
 - **Os links do `config.js` passam por uma checagem.** `cardapioUrl` e `avaliacaoUrl` só valem com `https://`, e as fotos do mural só valem se estiverem no próprio site. Fora disso, o endereço é ignorado e aparece um aviso no console do navegador.
 - **Limite do GitHub Pages:** ele não deixa configurar cabeçalhos de segurança como o `X-Frame-Options`, então outro site consegue mostrar esta página dentro de um quadro. Como aqui não há login nem pagamento, o risco é baixo. Com domínio próprio atrás de um serviço como o Cloudflare, dá para incluir esses cabeçalhos.
-- **Conta do GitHub:** quem entra na conta `ananespolo` muda o site. Mantenha a verificação em duas etapas ligada (Settings → Password and authentication).
+- **Conta do GitHub:** quem entra na conta `ananespolo`, dona da organização `cafeteria-o-farol`, muda o site. Mantenha a verificação em duas etapas ligada (Settings → Password and authentication).
 
 Mural e WhatsApp:
 
