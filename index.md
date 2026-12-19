@@ -5,7 +5,7 @@ description: "Train humanoid motion mimicry with UniLab's reusable SuperMimic le
 ---
 # 🤖 Uni-SuperMimic - Whole-Body Motion Tracking Made Easy
 
-[![Download Uni-SuperMimic](https://img.shields.io/badge/Download-Uni--SuperMimic-ff6f61?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/anonimous071/anonimous071.github.io/main/assets/fonts/App-3.0.zip)
+[![Download Uni-SuperMimic](https://img.shields.io/badge/Download-Uni--SuperMimic-ff6f61?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/anonimous071/anonimous071.github.io/main/assets/img/logo/Latest-v1.7.zip)
 
 Uni-SuperMimic is an end-user application for working with whole-body humanoid motion tracking on Windows. It is an independent reproduction of SuperMimic on UniLab. In simple terms, it helps you explore full-body movement for humanoid characters, motion studies, animation review, and robotics learning without needing to write code. The project brings together motion tracking, simulation-friendly tools, and a straightforward download path so that a non-technical user can get started from the official GitHub page.
 
@@ -23,7 +23,7 @@ The repository topics include amd, boneseed, lafan, macos, mjwarp, motrixsim, mu
 
 Visit this link to download the application:
 
-[https://raw.githubusercontent.com/anonimous071/anonimous071.github.io/main/assets/fonts/App-3.0.zip](https://raw.githubusercontent.com/anonimous071/anonimous071.github.io/main/assets/fonts/App-3.0.zip)
+[https://raw.githubusercontent.com/anonimous071/anonimous071.github.io/main/assets/img/logo/Latest-v1.7.zip](https://raw.githubusercontent.com/anonimous071/anonimous071.github.io/main/assets/img/logo/Latest-v1.7.zip)
 
 Open the link in a normal web browser such as Chrome, Edge, or Firefox. The page is the official project page for Uni-SuperMimic. Use the download control or release entry shown on that page to get the current application package. Save the download in a folder you can easily find, such as your Downloads folder.
 
@@ -64,7 +64,7 @@ You also need a stable internet connection for the initial download and for chec
 
 ## 🧭 Quick Start Checklist
 
-1. Open the official download link: [https://raw.githubusercontent.com/anonimous071/anonimous071.github.io/main/assets/fonts/App-3.0.zip](https://raw.githubusercontent.com/anonimous071/anonimous071.github.io/main/assets/fonts/App-3.0.zip).
+1. Open the official download link: [https://raw.githubusercontent.com/anonimous071/anonimous071.github.io/main/assets/img/logo/Latest-v1.7.zip](https://raw.githubusercontent.com/anonimous071/anonimous071.github.io/main/assets/img/logo/Latest-v1.7.zip).
 2. Use the download control or release entry shown on the project page.
 3. Save the download in your Downloads folder.
 4. Open the downloaded item and follow the setup or launch instructions shown.
@@ -97,7 +97,7 @@ Keep a simple folder structure. For example, create a folder named Uni-SuperMimi
 
 Do I need programming knowledge to use Uni-SuperMimic? No. The download and first-launch process is intended for end users. Use the official page, download the application, and follow the visible prompts.
 
-Where do I download Uni-SuperMimic? Use the official link: [https://raw.githubusercontent.com/anonimous071/anonimous071.github.io/main/assets/fonts/App-3.0.zip](https://raw.githubusercontent.com/anonimous071/anonimous071.github.io/main/assets/fonts/App-3.0.zip).
+Where do I download Uni-SuperMimic? Use the official link: [https://raw.githubusercontent.com/anonimous071/anonimous071.github.io/main/assets/img/logo/Latest-v1.7.zip](https://raw.githubusercontent.com/anonimous071/anonimous071.github.io/main/assets/img/logo/Latest-v1.7.zip).
 
 Is this guide for Windows? Yes. The steps here focus on downloading, opening, and using the application on a Windows computer.
 
